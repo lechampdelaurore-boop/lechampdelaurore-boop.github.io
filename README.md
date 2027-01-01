@@ -26,7 +26,7 @@ L'accueil range les applis par thème, dans des blocs fermés au départ qui s'o
 <meta name="appli-theme" content="ecrire">
 ```
 
-Thèmes possibles : `lire` (Lire et réciter), `ecrire` (Écrire sans fautes), `maths` (Maths), `monde` (Découvrir le monde). Sans balise ou avec un thème inconnu, l'appli va dans « Autres applis ». Pour les applis plus anciennes, le thème est donné dans `THEME_PAR_DEFAUT` (dans `index.html`) ; la balise de l'appli gagne toujours. Pour ajouter un thème, compléter `THEMES` dans `index.html`.
+Thèmes possibles : `lire` (Lire et réciter), `ecrire` (Écrire sans fautes), `maths` (Maths), `monde` (Découvrir le monde), `anglais` (Anglais, pastille aux deux drapeaux dessinés). Sans balise ou avec un thème inconnu, l'appli va dans « Autres applis ». Pour les applis plus anciennes, le thème est donné dans `THEME_PAR_DEFAUT` (dans `index.html`) ; la balise de l'appli gagne toujours. Pour ajouter un thème, compléter `THEMES` dans `index.html` (un emoji, ou une pastille dessinée dans `PASTILLES`).
 
 La bulle du compagnon propose la dernière appli ouverte depuis l'accueil (« On continue … ? »).
 
